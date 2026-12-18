@@ -104,6 +104,50 @@ veridantai-aiml-internship/
     └── Self_Assessment_and_90_Day_Goals.pdf
 ```
 
+
+## Day 3 – Titanic Feature Engineering & Hyperparameter Tuning
+
+### Project Overview
+
+Enhanced the Titanic survival prediction project using feature engineering, leakage-safe preprocessing, cross-validation, and hyperparameter tuning.
+
+### Models and Results
+
+| Model | CV Mean | CV Std | Test Accuracy | F1 Score | ROC-AUC |
+|---|---:|---:|---:|---:|---:|
+| Logistic Regression | 80.76% | 2.21% | 82.68% | 75.59% | 0.8599 |
+| Tuned Decision Tree | 82.87% | 1.59% | 77.65% | 67.74% | 0.7910 |
+| Tuned Random Forest | 83.29% | 2.32% | 81.01% | 73.44% | 0.8377 |
+
+### Best Model
+
+Tuned Random Forest was selected based on its highest mean cross-validation accuracy of 83.29%.
+
+### Feature Engineering
+
+- `family_size`: Total family members travelling together.
+- `is_alone`: Indicates whether a passenger travelled alone.
+- `fare_per_person`: Fare divided by family size.
+- `age_group`: Categorizes passengers by age.
+
+### Hyperparameter Tuning
+
+GridSearchCV was applied to Random Forest and Decision Tree using stratified 5-fold cross-validation.
+
+### Model Evaluation
+
+Evaluated models using accuracy, precision, recall, F1-score, ROC-AUC, and ROC curves.
+
+### Model Deployment
+
+- Saved the trained pipeline as `titanic_model.joblib`.
+- Implemented `predict_passenger()` to predict passenger survival probability.
+- Demonstrated predictions using two sample passenger records.
+
+### Notebook
+
+[Day 3 – Titanic Feature Engineering, Random Forest & Hyperparameter Tuning](day03_titanic_tuning.ipynb)
+
 # Author Information
 
 **Name:** Akhilesh Singh Yadav  
