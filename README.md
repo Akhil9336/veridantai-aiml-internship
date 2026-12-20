@@ -138,6 +138,12 @@ GridSearchCV was applied to Random Forest and Decision Tree using stratified 5-f
 
 Evaluated models using accuracy, precision, recall, F1-score, ROC-AUC, and ROC curves.
 
+### Final Model Selection
+
+Tuned Random Forest was selected based on its highest mean 5-fold cross-validation accuracy of 83.29%, with a standard deviation of 2.32%.
+
+Although Logistic Regression achieved higher test accuracy and ROC-AUC, Random Forest had the strongest average cross-validation performance. Therefore, the final model selection followed the cross-validation-based evaluation criterion.
+
 ### Model Deployment
 
 - Saved the trained pipeline as `titanic_model.joblib`.
