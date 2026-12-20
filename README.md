@@ -103,6 +103,47 @@ veridantai-aiml-internship/
     ├── Self_Assessment_and_90_Day_Goals.docx
     └── Self_Assessment_and_90_Day_Goals.pdf
 ```
+## Day 2 – Titanic Dataset: Data Preprocessing and Exploratory Data Analysis
+
+**Status:** In Progress
+
+### Objective
+Work with the Titanic dataset to understand the data, handle missing values, perform exploratory data analysis (EDA), and build initial machine learning models to predict passenger survival.
+
+### Work Completed
+- Loaded and explored the Titanic dataset.
+- Checked dataset dimensions, column information, and missing values.
+- Analysed duplicate records.
+- Performed data cleaning and preprocessing.
+- Explored survival patterns based on passenger gender, ticket class, age, and fare.
+- Created visualisations to understand relationships between passenger features and survival.
+- Trained Logistic Regression and Decision Tree classification models.
+- Evaluated model performance using accuracy and 5-fold cross-validation.
+
+### Model Evaluation
+
+| Model | Test Accuracy | 5-Fold CV Mean |
+|---|---:|---:|
+| Logistic Regression | 80.45% | 79.64% |
+| Decision Tree | 82.12% | 77.26% |
+
+Logistic Regression was considered more consistent based on its higher mean cross-validation score.
+
+### EDA Observations
+- Overall passenger survival rate was approximately 38.38%.
+- Female survival rate was approximately 74.20%, compared with 18.89% for males.
+- First-class passengers had a survival rate of approximately 62.96%.
+- Second-class passengers had a survival rate of approximately 47.28%.
+- Third-class passengers had a survival rate of approximately 24.24%.
+
+### Remaining Work
+- Complete and verify all required Day 2 analysis.
+- Review missing-value handling decisions.
+- Verify that all required EDA visualisations and numerical insights are included.
+- Finalise model evaluation, confusion matrix, and conclusions.
+
+### Notebook
+`day02_titanic.ipynb`
 
 
 ## Day 3 – Titanic Feature Engineering & Hyperparameter Tuning
