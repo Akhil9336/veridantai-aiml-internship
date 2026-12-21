@@ -25,3 +25,4 @@ desktop.ini
 
 # Python log files
 *.log
+housing_model.joblib

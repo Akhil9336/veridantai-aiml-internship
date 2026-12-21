@@ -195,6 +195,169 @@ Although Logistic Regression achieved higher test accuracy and ROC-AUC, Random F
 
 [Day 3 – Titanic Feature Engineering, Random Forest & Hyperparameter Tuning](day03_titanic_tuning.ipynb)
 
+# Day 4 – California Housing Price Prediction
+
+## Project Overview
+
+Developed a Machine Learning Regression Model to predict median house values using the California Housing dataset from Scikit-learn.
+
+The project includes Exploratory Data Analysis (EDA), feature engineering, regression model comparison, hyperparameter tuning, model evaluation, feature importance analysis, and model deployment preparation.
+
+## 1. Dataset Information
+
+- **Dataset:** California Housing Dataset
+- **Source:** `sklearn.datasets.fetch_california_housing(as_frame=True)`
+- **Total Records:** 20,640
+- **Original Features:** 8
+- **Target Variable:** `MedHouseVal`
+- **Training Data:** 80% (16,512 records)
+- **Testing Data:** 20% (4,128 records)
+- **Random State:** 42
+
+## 2. Exploratory Data Analysis (EDA)
+
+Performed the following analysis:
+
+- Checked dataset shape, data types, missing values and duplicates.
+- Analyzed feature and target distributions.
+- Visualized the distribution of median house values.
+- Created a correlation heatmap.
+- Analyzed the correlation of individual features with the target variable.
+- Identified five numerical insights from the dataset.
+
+### Key EDA Findings
+
+- Mean median house value: approximately 2.0686.
+- Median house value: approximately 1.797.
+- Maximum target value: approximately 5.0.
+- Strongest positive correlation: `MedInc` (0.6881).
+- Strongest negative correlation: `Latitude` (-0.1442).
+
+## 3. Feature Engineering
+
+Created three additional features:
+
+| Engineered Feature | Description |
+|---|---|
+| `rooms_per_household` | Average number of rooms per household member. |
+| `bedrooms_ratio` | Ratio of average bedrooms to average rooms. |
+| `population_per_household` | Average population per household member. |
+
+Used a Scikit-learn Pipeline containing median imputation, StandardScaler and the regression model to maintain a consistent preprocessing workflow without test-data leakage.
+
+## 4. Regression Models and Cross-Validation
+
+Compared four regression algorithms using 5-fold KFold cross-validation.
+
+| Model | CV RMSE Mean | CV RMSE Std | CV R² Mean | CV R² Std |
+|---|---:|---:|---:|---:|
+| Linear Regression | 0.674 | 0.016 | 0.659 | 0.018 |
+| Ridge Regression | 0.674 | 0.016 | 0.659 | 0.018 |
+| Random Forest | 0.513 | 0.011 | 0.803 | 0.006 |
+| Gradient Boosting | 0.529 | 0.014 | 0.791 | 0.009 |
+
+**Initial Best Model:** Random Forest Regressor.
+
+## 5. Hyperparameter Tuning
+
+Applied RandomizedSearchCV to optimize the Random Forest Regressor.
+
+- Number of parameter combinations: 20
+- Cross-validation folds: 5
+- Best CV RMSE: 0.5118
+- Best CV RMSE Standard Deviation: 0.0118
+
+### Best Hyperparameters
+
+| Hyperparameter | Value |
+|---|---:|
+| `n_estimators` | 150 |
+| `max_depth` | 25 |
+| `min_samples_split` | 2 |
+| `min_samples_leaf` | 1 |
+| `max_features` | 1.0 |
+
+## 6. Final Model Evaluation
+
+The tuned Random Forest model was evaluated on the unseen test dataset.
+
+| Model | CV RMSE Mean | CV RMSE Std | Test RMSE | Test MAE | Test R² |
+|---|---:|---:|---:|---:|---:|
+| Linear Regression | 0.674 | 0.016 | 0.674 | 0.487 | 0.653 |
+| Ridge Regression | 0.674 | 0.016 | 0.674 | 0.487 | 0.653 |
+| Random Forest | 0.513 | 0.011 | 0.505 | 0.329 | 0.805 |
+| Gradient Boosting | 0.529 | 0.014 | 0.538 | 0.367 | 0.779 |
+| **Tuned Random Forest (Final)** | **0.5118** | **0.0118** | **0.5038** | **0.3285** | **0.8063** |
+
+### Evaluation Visualizations
+
+Generated the following visualizations:
+
+1. Actual vs Predicted House Values.
+2. Residual Distribution.
+3. Residuals vs Predicted Values.
+4. Top 10 Feature Importances.
+
+## 7. Feature Importance Analysis
+
+The feature importance analysis identified the following important predictive variables:
+
+1. `MedInc` – Median income was the most influential feature.
+2. `AveOccup` – Average household occupancy was the second most important feature.
+3. `Longitude` and `Latitude` – Geographical location also contributed significantly.
+4. `HouseAge` and engineered features provided additional predictive information.
+
+These importance scores represent predictive contribution, not necessarily causal relationships.
+
+## 8. Final Model Selection
+
+Selected the Tuned Random Forest Regressor based on cross-validation performance.
+
+Random Forest and Gradient Boosting had overlapping one-standard-deviation RMSE ranges. Random Forest was preferred because it achieved a lower mean RMSE and higher mean R².
+
+The final model achieved a test R² of **0.8063**, demonstrating good predictive performance on unseen data.
+
+## 9. Model Saving and Prediction
+
+Saved the complete trained pipeline using Joblib:
+
+`housing_model.joblib`
+
+Implemented a reusable `predict_price()` function that:
+
+- Accepts district-level housing features.
+- Automatically calculates the three engineered features.
+- Uses the saved pipeline to predict median house values.
+- Returns the predicted value and its approximate USD equivalent.
+
+Tested the prediction function with two example inputs.
+
+## 10. Project Files
+
+| File | Description |
+|---|---|
+| `day04_housing_regression.ipynb` | Complete Day 4 Jupyter Notebook |
+| `housing_model.joblib` | Saved tuned Random Forest pipeline |
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Joblib
+- Jupyter Notebook
+- Git and GitHub
+
+## Conclusion
+
+Successfully developed and evaluated a California Housing Price Prediction model using multiple regression algorithms.
+
+The Tuned Random Forest Regressor achieved a test RMSE of **0.5038**, MAE of **0.3285**, and R² of **0.8063**.
+
+This project demonstrates the complete machine learning workflow, from data exploration and feature engineering to model optimization, evaluation, and saving a reusable prediction pipeline.
+
 # Author Information
 
 **Name:** Akhilesh Singh Yadav  
