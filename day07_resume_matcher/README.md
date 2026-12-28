@@ -36,13 +36,41 @@ All resumes exclude names, gender, age and college information.
 
 ## 4. Evaluation
 
-The ranking system is evaluated using Precision@3 by comparing
-the top three recommended resumes against manually assigned
-relevance labels.
+The resume matching system was evaluated using
+Precision@3 by comparing the top three recommended
+resumes against manually assigned relevance labels.
 
-**Precision@3 = Relevant resumes in the top 3 / 3**
+### Precision@3 Formula
 
-The notebook contains the job-wise evaluation and ranking analysis.
+Precision@3 = Number of Relevant Resumes in Top 3 / 3
+
+### Evaluation Results
+
+| Job ID | Job Role | Predicted Top 3 | Precision@3 |
+|--------|----------|-----------------|-------------|
+| J01 | Data Analyst | R01, R11, R06 | 100% |
+| J02 | Machine Learning Engineer | R02, R07, R12 | 100% |
+| J03 | Backend Developer | R03, R13, R15 | 66.67% |
+| J04 | Frontend Developer | R04, R09, R14 | 100% |
+| J05 | QA Automation Engineer | R05, R10, R13 | 100% |
+
+### Overall Mean Precision@3
+
+**93.33%**
+
+The system correctly identified 14 out of 15
+recommended resumes across five job descriptions.
+
+### Error Analysis
+
+R13, a QA Automation Engineer resume, ranked second
+for the Backend Developer role with a cosine similarity
+score of 0.6411 due to overlapping technical keywords
+such as FastAPI, PostgreSQL and authentication.
+
+This demonstrates a limitation of TF-IDF in
+distinguishing between different professional
+responsibilities that share similar technical vocabulary.
 
 [View Jupyter Notebook](day07_resume_matcher.ipynb)
 
