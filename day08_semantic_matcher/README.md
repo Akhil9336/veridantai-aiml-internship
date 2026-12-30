@@ -168,7 +168,7 @@ reused across API requests using caching.
 
 ### Swagger UI
 
-![Swagger UI](screenshots/swagger_ui.pdf)
+![Swagger UI](screenshots/swagger_ui.png)
 
 ## 10. Automated Testing
 
