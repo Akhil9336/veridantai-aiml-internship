@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing cache
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Model files
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Model directories
+models/
+.cache/
+
+# Environment variables
+.env
