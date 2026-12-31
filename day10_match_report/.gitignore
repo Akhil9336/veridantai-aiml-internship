@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing cache
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Model files
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+
+# Model directories
+models/
+.cache/
+huggingface/
+
+# Environment variables
+.env
+
+# Streamlit secrets
+.streamlit/secrets.toml
