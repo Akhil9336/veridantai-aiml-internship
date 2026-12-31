@@ -1,0 +1,1764 @@
+{
+    "selected_weight": 0.5,
+    "day8_alpha": 0.5,
+    "jobs": {
+        "J01": {
+            "role": "Data Analyst",
+            "candidates": [
+                {
+                    "resume_id": "R01",
+                    "hybrid_score": 0.6885231495148132,
+                    "skill_coverage": 0.875,
+                    "matched_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL"
+                    ],
+                    "missing_skills": [
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R02",
+                    "hybrid_score": 0.18657449009924687,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R03",
+                    "hybrid_score": 0.1355934107086975,
+                    "skill_coverage": 0.125,
+                    "matched_skills": [
+                        "SQL"
+                    ],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R04",
+                    "hybrid_score": 0.06925343820630575,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R05",
+                    "hybrid_score": 0.0744085461824394,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R06",
+                    "hybrid_score": 0.5283035304401899,
+                    "skill_coverage": 0.5,
+                    "matched_skills": [
+                        "Data Cleaning",
+                        "Excel",
+                        "SQL",
+                        "Statistical Analysis"
+                    ],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Visualization",
+                        "Power BI",
+                        "Power Query"
+                    ]
+                },
+                {
+                    "resume_id": "R07",
+                    "hybrid_score": 0.07094958235563611,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R08",
+                    "hybrid_score": 0.15420434143646675,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R09",
+                    "hybrid_score": 0.15311045397388448,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R10",
+                    "hybrid_score": 0.10710906747606913,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R11",
+                    "hybrid_score": 0.5588150757929087,
+                    "skill_coverage": 0.875,
+                    "matched_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL"
+                    ],
+                    "missing_skills": [
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R12",
+                    "hybrid_score": 0.17733135058527133,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R13",
+                    "hybrid_score": 0.10731262939494508,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R14",
+                    "hybrid_score": 0.08123980538504084,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R15",
+                    "hybrid_score": 0.15235515097191693,
+                    "skill_coverage": 0.125,
+                    "matched_skills": [
+                        "SQL"
+                    ],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R16",
+                    "hybrid_score": 0.4357337365397067,
+                    "skill_coverage": 0.375,
+                    "matched_skills": [
+                        "Excel",
+                        "Power BI",
+                        "SQL"
+                    ],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Power Query",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R17",
+                    "hybrid_score": 0.17830496162118636,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R18",
+                    "hybrid_score": 0.12937689403599736,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R19",
+                    "hybrid_score": 0.04076945542958553,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                },
+                {
+                    "resume_id": "R20",
+                    "hybrid_score": 0.08890518147440277,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "DAX",
+                        "Data Cleaning",
+                        "Data Visualization",
+                        "Excel",
+                        "Power BI",
+                        "Power Query",
+                        "SQL",
+                        "Statistical Analysis"
+                    ]
+                }
+            ]
+        },
+        "J02": {
+            "role": "Machine Learning Engineer",
+            "candidates": [
+                {
+                    "resume_id": "R01",
+                    "hybrid_score": 0.20012307266807872,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Python",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R02",
+                    "hybrid_score": 0.5013492847850958,
+                    "skill_coverage": 1.0,
+                    "matched_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Python",
+                        "Scikit-learn"
+                    ],
+                    "missing_skills": []
+                },
+                {
+                    "resume_id": "R03",
+                    "hybrid_score": 0.22596752984962867,
+                    "skill_coverage": 0.2,
+                    "matched_skills": [
+                        "FastAPI",
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R04",
+                    "hybrid_score": 0.15668631401459104,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Python",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R05",
+                    "hybrid_score": 0.16841203556401801,
+                    "skill_coverage": 0.1,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R06",
+                    "hybrid_score": 0.25774185099206737,
+                    "skill_coverage": 0.2,
+                    "matched_skills": [
+                        "Pandas",
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R07",
+                    "hybrid_score": 0.4155282260253268,
+                    "skill_coverage": 0.4,
+                    "matched_skills": [
+                        "Model Evaluation",
+                        "NumPy",
+                        "Python",
+                        "Scikit-learn"
+                    ],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Pandas"
+                    ]
+                },
+                {
+                    "resume_id": "R08",
+                    "hybrid_score": 0.20279592682043712,
+                    "skill_coverage": 0.1,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R09",
+                    "hybrid_score": 0.1531024769046278,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Python",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R10",
+                    "hybrid_score": 0.18297627752839019,
+                    "skill_coverage": 0.1,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R11",
+                    "hybrid_score": 0.13973415120504257,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Python",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R12",
+                    "hybrid_score": 0.6026925644479528,
+                    "skill_coverage": 1.0,
+                    "matched_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Python",
+                        "Scikit-learn"
+                    ],
+                    "missing_skills": []
+                },
+                {
+                    "resume_id": "R13",
+                    "hybrid_score": 0.2301296843090007,
+                    "skill_coverage": 0.2,
+                    "matched_skills": [
+                        "FastAPI",
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R14",
+                    "hybrid_score": 0.17063026483735946,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Python",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R15",
+                    "hybrid_score": 0.1922008282999044,
+                    "skill_coverage": 0.1,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R16",
+                    "hybrid_score": 0.16900646457826254,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Python",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R17",
+                    "hybrid_score": 0.33615201141544054,
+                    "skill_coverage": 0.5,
+                    "matched_skills": [
+                        "FastAPI",
+                        "NumPy",
+                        "Pandas",
+                        "Python",
+                        "Scikit-learn"
+                    ],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation"
+                    ]
+                },
+                {
+                    "resume_id": "R18",
+                    "hybrid_score": 0.16461433670749362,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Python",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R19",
+                    "hybrid_score": 0.09418403427017187,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Python",
+                        "Scikit-learn"
+                    ]
+                },
+                {
+                    "resume_id": "R20",
+                    "hybrid_score": 0.12560422576789762,
+                    "skill_coverage": 0.1,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Cross Validation",
+                        "Data Preprocessing",
+                        "FastAPI",
+                        "Feature Engineering",
+                        "Machine Learning",
+                        "Model Evaluation",
+                        "NumPy",
+                        "Pandas",
+                        "Scikit-learn"
+                    ]
+                }
+            ]
+        },
+        "J03": {
+            "role": "Backend Developer",
+            "candidates": [
+                {
+                    "resume_id": "R01",
+                    "hybrid_score": 0.10723138759949744,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "Authentication",
+                        "Docker",
+                        "FastAPI",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "Python",
+                        "REST API",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R02",
+                    "hybrid_score": 0.14810835136461992,
+                    "skill_coverage": 0.3333333333333333,
+                    "matched_skills": [
+                        "Docker",
+                        "FastAPI",
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Authentication",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "REST API",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R03",
+                    "hybrid_score": 0.5910962343102023,
+                    "skill_coverage": 0.8888888888888888,
+                    "matched_skills": [
+                        "Authentication",
+                        "FastAPI",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "Python",
+                        "REST API",
+                        "Unit Testing"
+                    ],
+                    "missing_skills": [
+                        "Docker"
+                    ]
+                },
+                {
+                    "resume_id": "R04",
+                    "hybrid_score": 0.30474647612126393,
+                    "skill_coverage": 0.2222222222222222,
+                    "matched_skills": [
+                        "Git",
+                        "REST API"
+                    ],
+                    "missing_skills": [
+                        "Authentication",
+                        "Docker",
+                        "FastAPI",
+                        "JWT",
+                        "PostgreSQL",
+                        "Python",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R05",
+                    "hybrid_score": 0.2192167900603698,
+                    "skill_coverage": 0.2222222222222222,
+                    "matched_skills": [
+                        "Authentication",
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Docker",
+                        "FastAPI",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "REST API",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R06",
+                    "hybrid_score": 0.15467954453538324,
+                    "skill_coverage": 0.1111111111111111,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Authentication",
+                        "Docker",
+                        "FastAPI",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "REST API",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R07",
+                    "hybrid_score": 0.15957720349850074,
+                    "skill_coverage": 0.2222222222222222,
+                    "matched_skills": [
+                        "Docker",
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Authentication",
+                        "FastAPI",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "REST API",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R08",
+                    "hybrid_score": 0.5537669798901561,
+                    "skill_coverage": 0.7777777777777778,
+                    "matched_skills": [
+                        "Authentication",
+                        "Docker",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "Python",
+                        "REST API"
+                    ],
+                    "missing_skills": [
+                        "FastAPI",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R09",
+                    "hybrid_score": 0.28954078726786353,
+                    "skill_coverage": 0.3333333333333333,
+                    "matched_skills": [
+                        "Git",
+                        "REST API",
+                        "Unit Testing"
+                    ],
+                    "missing_skills": [
+                        "Authentication",
+                        "Docker",
+                        "FastAPI",
+                        "JWT",
+                        "PostgreSQL",
+                        "Python"
+                    ]
+                },
+                {
+                    "resume_id": "R10",
+                    "hybrid_score": 0.24365039396261406,
+                    "skill_coverage": 0.1111111111111111,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Authentication",
+                        "Docker",
+                        "FastAPI",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "REST API",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R11",
+                    "hybrid_score": 0.10415281297047588,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "Authentication",
+                        "Docker",
+                        "FastAPI",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "Python",
+                        "REST API",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R12",
+                    "hybrid_score": 0.24345342175831886,
+                    "skill_coverage": 0.4444444444444444,
+                    "matched_skills": [
+                        "Docker",
+                        "FastAPI",
+                        "Git",
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Authentication",
+                        "JWT",
+                        "PostgreSQL",
+                        "REST API",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R13",
+                    "hybrid_score": 0.5268434410828349,
+                    "skill_coverage": 0.6666666666666666,
+                    "matched_skills": [
+                        "Authentication",
+                        "FastAPI",
+                        "JWT",
+                        "PostgreSQL",
+                        "Python",
+                        "REST API"
+                    ],
+                    "missing_skills": [
+                        "Docker",
+                        "Git",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R14",
+                    "hybrid_score": 0.2388004895587065,
+                    "skill_coverage": 0.2222222222222222,
+                    "matched_skills": [
+                        "Git",
+                        "REST API"
+                    ],
+                    "missing_skills": [
+                        "Authentication",
+                        "Docker",
+                        "FastAPI",
+                        "JWT",
+                        "PostgreSQL",
+                        "Python",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R15",
+                    "hybrid_score": 0.5724294306008306,
+                    "skill_coverage": 0.6666666666666666,
+                    "matched_skills": [
+                        "Authentication",
+                        "Docker",
+                        "JWT",
+                        "Python",
+                        "REST API",
+                        "Unit Testing"
+                    ],
+                    "missing_skills": [
+                        "FastAPI",
+                        "Git",
+                        "PostgreSQL"
+                    ]
+                },
+                {
+                    "resume_id": "R16",
+                    "hybrid_score": 0.0690493015491641,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "Authentication",
+                        "Docker",
+                        "FastAPI",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "Python",
+                        "REST API",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R17",
+                    "hybrid_score": 0.12180548532473866,
+                    "skill_coverage": 0.2222222222222222,
+                    "matched_skills": [
+                        "FastAPI",
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Authentication",
+                        "Docker",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "REST API",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R18",
+                    "hybrid_score": 0.3479129426406698,
+                    "skill_coverage": 0.5555555555555556,
+                    "matched_skills": [
+                        "Docker",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "REST API"
+                    ],
+                    "missing_skills": [
+                        "Authentication",
+                        "FastAPI",
+                        "Python",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R19",
+                    "hybrid_score": 0.19712931067244016,
+                    "skill_coverage": 0.2222222222222222,
+                    "matched_skills": [
+                        "Git",
+                        "REST API"
+                    ],
+                    "missing_skills": [
+                        "Authentication",
+                        "Docker",
+                        "FastAPI",
+                        "JWT",
+                        "PostgreSQL",
+                        "Python",
+                        "Unit Testing"
+                    ]
+                },
+                {
+                    "resume_id": "R20",
+                    "hybrid_score": 0.20346943569631992,
+                    "skill_coverage": 0.1111111111111111,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "Authentication",
+                        "Docker",
+                        "FastAPI",
+                        "Git",
+                        "JWT",
+                        "PostgreSQL",
+                        "REST API",
+                        "Unit Testing"
+                    ]
+                }
+            ]
+        },
+        "J04": {
+            "role": "Frontend Developer",
+            "candidates": [
+                {
+                    "resume_id": "R01",
+                    "hybrid_score": 0.05710736021183479,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R02",
+                    "hybrid_score": 0.08834765399101566,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R03",
+                    "hybrid_score": 0.27584810184589886,
+                    "skill_coverage": 0.25,
+                    "matched_skills": [
+                        "Git",
+                        "REST API"
+                    ],
+                    "missing_skills": [
+                        "CSS",
+                        "HTML",
+                        "JavaScript",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R04",
+                    "hybrid_score": 0.5830893204377705,
+                    "skill_coverage": 0.875,
+                    "matched_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design"
+                    ],
+                    "missing_skills": [
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R05",
+                    "hybrid_score": 0.1925851903237926,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R06",
+                    "hybrid_score": 0.07656856887492357,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R07",
+                    "hybrid_score": 0.13286961793712393,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R08",
+                    "hybrid_score": 0.22918754388359835,
+                    "skill_coverage": 0.25,
+                    "matched_skills": [
+                        "Git",
+                        "REST API"
+                    ],
+                    "missing_skills": [
+                        "CSS",
+                        "HTML",
+                        "JavaScript",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R09",
+                    "hybrid_score": 0.5035751021392803,
+                    "skill_coverage": 0.625,
+                    "matched_skills": [
+                        "Git",
+                        "REST API",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ],
+                    "missing_skills": [
+                        "CSS",
+                        "HTML",
+                        "JavaScript"
+                    ]
+                },
+                {
+                    "resume_id": "R10",
+                    "hybrid_score": 0.20883977986382388,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R11",
+                    "hybrid_score": 0.05937397631315849,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R12",
+                    "hybrid_score": 0.17441817975839047,
+                    "skill_coverage": 0.125,
+                    "matched_skills": [
+                        "Git"
+                    ],
+                    "missing_skills": [
+                        "CSS",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R13",
+                    "hybrid_score": 0.2622750483791433,
+                    "skill_coverage": 0.125,
+                    "matched_skills": [
+                        "REST API"
+                    ],
+                    "missing_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R14",
+                    "hybrid_score": 0.47370218028031214,
+                    "skill_coverage": 0.75,
+                    "matched_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "Responsive Design"
+                    ],
+                    "missing_skills": [
+                        "React",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R15",
+                    "hybrid_score": 0.26347802259113584,
+                    "skill_coverage": 0.125,
+                    "matched_skills": [
+                        "REST API"
+                    ],
+                    "missing_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R16",
+                    "hybrid_score": 0.028879582789236115,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R17",
+                    "hybrid_score": 0.05718506883399106,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R18",
+                    "hybrid_score": 0.19574034786937033,
+                    "skill_coverage": 0.25,
+                    "matched_skills": [
+                        "Git",
+                        "REST API"
+                    ],
+                    "missing_skills": [
+                        "CSS",
+                        "HTML",
+                        "JavaScript",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R19",
+                    "hybrid_score": 0.5277953187800931,
+                    "skill_coverage": 0.875,
+                    "matched_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design"
+                    ],
+                    "missing_skills": [
+                        "TypeScript"
+                    ]
+                },
+                {
+                    "resume_id": "R20",
+                    "hybrid_score": 0.17331676134334606,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "CSS",
+                        "Git",
+                        "HTML",
+                        "JavaScript",
+                        "REST API",
+                        "React",
+                        "Responsive Design",
+                        "TypeScript"
+                    ]
+                }
+            ]
+        },
+        "J05": {
+            "role": "QA Automation Engineer",
+            "candidates": [
+                {
+                    "resume_id": "R01",
+                    "hybrid_score": 0.06194854614724372,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Python",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R02",
+                    "hybrid_score": 0.10272682752947902,
+                    "skill_coverage": 0.1111111111111111,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R03",
+                    "hybrid_score": 0.2503496415240269,
+                    "skill_coverage": 0.2222222222222222,
+                    "matched_skills": [
+                        "Pytest",
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R04",
+                    "hybrid_score": 0.1653138052395175,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Python",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R05",
+                    "hybrid_score": 0.6438828406862862,
+                    "skill_coverage": 0.8888888888888888,
+                    "matched_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Python",
+                        "Regression Testing",
+                        "Selenium"
+                    ],
+                    "missing_skills": [
+                        "Pytest"
+                    ]
+                },
+                {
+                    "resume_id": "R06",
+                    "hybrid_score": 0.1115661163235803,
+                    "skill_coverage": 0.1111111111111111,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R07",
+                    "hybrid_score": 0.08649333407470924,
+                    "skill_coverage": 0.1111111111111111,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R08",
+                    "hybrid_score": 0.19185662252223817,
+                    "skill_coverage": 0.1111111111111111,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R09",
+                    "hybrid_score": 0.20283544279156435,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Python",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R10",
+                    "hybrid_score": 0.6296931550591852,
+                    "skill_coverage": 1.0,
+                    "matched_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Python",
+                        "Regression Testing",
+                        "Selenium"
+                    ],
+                    "missing_skills": []
+                },
+                {
+                    "resume_id": "R11",
+                    "hybrid_score": 0.05448045968107057,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Python",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R12",
+                    "hybrid_score": 0.17519876739496668,
+                    "skill_coverage": 0.1111111111111111,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R13",
+                    "hybrid_score": 0.5608964465981392,
+                    "skill_coverage": 1.0,
+                    "matched_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Python",
+                        "Regression Testing",
+                        "Selenium"
+                    ],
+                    "missing_skills": []
+                },
+                {
+                    "resume_id": "R14",
+                    "hybrid_score": 0.17239152216953268,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Python",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R15",
+                    "hybrid_score": 0.2280975232573712,
+                    "skill_coverage": 0.1111111111111111,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R16",
+                    "hybrid_score": 0.046678809431068495,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Python",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R17",
+                    "hybrid_score": 0.10623081449423472,
+                    "skill_coverage": 0.1111111111111111,
+                    "matched_skills": [
+                        "Python"
+                    ],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R18",
+                    "hybrid_score": 0.11922372080071789,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Python",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R19",
+                    "hybrid_score": 0.14703883383414684,
+                    "skill_coverage": 0.0,
+                    "matched_skills": [],
+                    "missing_skills": [
+                        "API Testing",
+                        "Browser Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Pytest",
+                        "Python",
+                        "Regression Testing",
+                        "Selenium"
+                    ]
+                },
+                {
+                    "resume_id": "R20",
+                    "hybrid_score": 0.38898849050537565,
+                    "skill_coverage": 0.6666666666666666,
+                    "matched_skills": [
+                        "API Testing",
+                        "Bug Reporting",
+                        "Jira",
+                        "Postman",
+                        "Python",
+                        "Selenium"
+                    ],
+                    "missing_skills": [
+                        "Browser Testing",
+                        "Pytest",
+                        "Regression Testing"
+                    ]
+                }
+            ]
+        }
+    }
+}
