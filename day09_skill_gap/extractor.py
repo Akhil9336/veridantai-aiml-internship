@@ -2,35 +2,43 @@ import re
 from skills import SKILLS
 from resume_data import RESUMES, JOBS
 
-def build_patterns(use_aliases= True):
-    
+def build_patterns(use_aliases=True):
+
     lookup = {}
-    
+
+    # Build the complete skill lookup dictionary
+
     for standard_skill, aliases in SKILLS.items():
-        
+
         names = [standard_skill]
-        
+
         if use_aliases:
+
             names.extend(aliases)
-        
+
         for name in names:
-            
+
             key = name.casefold()
-            
+
             if key in lookup and lookup[key] != standard_skill:
-                
+
                 raise ValueError(
                     f"Conflicting skill alias: {name}"
-                )    
+                )
+
             lookup[key] = standard_skill
-            
-        sorted_names = sorted(
-            lookup,
-            key = len,
-            reverse=True
-        )
-        
-        pattern = re.compile(
+
+    # Sort skill names once after completing the loop
+
+    sorted_names = sorted(
+        lookup,
+        key=len,
+        reverse=True
+    )
+
+    # Compile the regular expression once
+
+    pattern = re.compile(
 
         r"(?<![\w+#.])(?:"
 
@@ -42,11 +50,9 @@ def build_patterns(use_aliases= True):
         + r")(?![\w+#])",
 
         re.IGNORECASE
-
     )
 
     return lookup, pattern
-
 
 BASIC_LOOKUP, BASIC_PATTERN = build_patterns(False)
 
